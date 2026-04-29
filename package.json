@@ -1,0 +1,14 @@
+{
+  "name": "insighta-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "insighta": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0"
+  }
+}
